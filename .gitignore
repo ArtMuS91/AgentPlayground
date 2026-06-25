@@ -39,6 +39,9 @@ ScaffoldingReadMe.txt
 # dotenv environment variables file
 .env
 
+# App configuration with secrets
+appsettings.json
+
 # Others
 ~$*
 *~
